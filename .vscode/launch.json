@@ -1,0 +1,77 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "InterviewSchedule_Initializer",
+            "request": "launch",
+            "mainClass": "dao.InterviewSchedule_Initializer",
+            "projectName": "JobManagement"
+        },
+        {
+            "type": "java",
+            "name": "InternshipAPP",
+            "request": "launch",
+            "mainClass": "control.InternshipAPP",
+            "projectName": "JobManagement"
+        },
+        {
+            "type": "java",
+            "name": "InterviewScheduleManagement",
+            "request": "launch",
+            "mainClass": "control.InterviewScheduleManagement",
+            "projectName": "JobManagement"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "ApplicantManagement",
+            "request": "launch",
+            "mainClass": "control.ApplicantManagement",
+            "projectName": "JobManagement"
+        },
+        {
+            "type": "java",
+            "name": "InterviewScheduleDriver",
+            "request": "launch",
+            "mainClass": "control.InterviewScheduleDriver",
+            "projectName": "JobManagement"
+        },
+        {
+            "type": "java",
+            "name": "JobManagement",
+            "request": "launch",
+            "mainClass": "control.JobManagement",
+            "projectName": "JobManagement"
+        },
+        {
+            "type": "java",
+            "name": "MatchEngine",
+            "request": "launch",
+            "mainClass": "control.MatchEngine",
+            "projectName": "JobManagement"
+        },
+        {
+            "type": "java",
+            "name": "Applicant_Initializer",
+            "request": "launch",
+            "mainClass": "dao.Applicant_Initializer",
+            "projectName": "JobManagement"
+        },
+        {
+            "type": "java",
+            "name": "Job_Initializer",
+            "request": "launch",
+            "mainClass": "dao.Job_Initializer",
+            "projectName": "JobManagement"
+        }
+    ]
+}

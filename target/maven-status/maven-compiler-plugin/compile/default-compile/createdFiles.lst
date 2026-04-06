@@ -1,0 +1,6 @@
+entity\Skills.class
+entity\Job.class
+entity\Applicant.class
+boundary_\ApplicantManagementUI.class
+boundary_\JobManagementUI.class
+boundary_\MatchEngineUI.class
